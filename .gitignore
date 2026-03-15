@@ -1,0 +1,7 @@
+duckdb_output/
+
+telephony_json/
+
+__pycache__/
+*.pyc
+.venv/
